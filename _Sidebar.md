@@ -1,4 +1,0 @@
-Classes
-* test
-* test
-* test
