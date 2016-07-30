@@ -1,16 +1,14 @@
-#Compound
-
-##Variables
+#Variables
 Elements in - private - placeholder variable
 
 String compound - private - takes in the compound name and is used to get broken down.
 
-##Constructors
+#Constructors
 Compound( ) - constructor that sets the compound variable to null.
 
 Compound( String comp ) - constructor that sets the compound variable to the compound imputed.
 
-##Methods
+#Methods
 String getCompound() - returns the compound variable
 
 String[] getInd() - returns the individual elements with how many it has in an array.
