@@ -1,4 +1,3 @@
-Elements
 #Variables 
 String[ ] elementName - private - array that contains the names of elements
 
