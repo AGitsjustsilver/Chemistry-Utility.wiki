@@ -1,4 +1,4 @@
-#variables
+#Variables
 
 #Methods
 void addText ( GridPane grid, String text, int col, int row ) - static - adds a string of text to the specified grid 
