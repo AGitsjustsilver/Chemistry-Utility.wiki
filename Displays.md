@@ -14,4 +14,14 @@ void symbolInput ( Stage p ) - static - the display where you can get an element
 
 void molarMassInput ( Stage p ) - static -  the display where you can input a compound and get some information and the total molar mass of the compound
 
+void helpName ( Stage p ) - static - displays helpful things related to the element's name
+
+void helpNum ( Stage p ) - static - displays helpful things related to the element's atomic number 
+
+void helpSym ( Stage p ) - static - displays helpful things related to the element's symbol
+
+void helpMolarMass ( Stage p ) - static - displays helpful things related to the element's or compound's molar mass
+
 Boolean verify ( int type, String verification ) - a method where by the type of verification you want it verifies if the string inputted is is valid or not
+
+void errorWindow ( Stage s ) - static - displays an error display if you used a ChemUtil method wrong
